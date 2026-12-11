@@ -2,7 +2,10 @@
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0B0E1B">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <title>كعب داير × قطر | مقترح شراكة إعلامية وسياحية متكاملة — بروميديا</title>
   <meta name="title" content="كعب داير × قطر | مقترح شراكة إعلامية وسياحية متكاملة — ProMedia">
   <meta name="description" content="موسم إعلامي وسياحي خاص لاكتشاف دولة قطر (14 – 23 ديسمبر 2026) — 10 حلقات رئيسية ومحتوى رقمي متكامل بقاعدة جماهيرية تتجاوز 10 ملايين متابع. مقدم من شركة ProMedia.">
@@ -33,8 +36,14 @@
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="assets/brand/promedia_logo.png">
 
+  <!-- Preconnect for Instant Mobile Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;600;700;800;900&family=Outfit:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap">
+
   <!-- Stylesheets -->
-  <link rel="stylesheet" href="css/style.css?v=8">
+  <link rel="stylesheet" href="css/style.css?v=9">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body>
@@ -108,7 +117,7 @@
       <div class="slide-container">
         <div class="promedia-stage">
           <div class="promedia-logo-wrap">
-            <img src="assets/brand/promedia_logo.png" alt="ProMedia Logo" class="promedia-hero-logo">
+            <img loading="eager" fetchpriority="high" decoding="async" src="assets/brand/promedia_logo.png" alt="ProMedia Logo" class="promedia-hero-logo">
           </div>
 
           <div class="promedia-presents-badge">
@@ -146,7 +155,7 @@
         <div class="opening-poster-stage">
           <div class="opening-artwork-hero-wrap">
             <div class="artwork-ambient-glow"></div>
-            <img src="assets/k3abdayr/logo_1.jpeg"
+            <img loading="eager" fetchpriority="high" decoding="async" src="assets/k3abdayr/logo_1.jpeg"
                  alt="K3AB DAYR × QATAR"
                  class="opening-artwork-hero-img opening-cartoon-hero-img"
                  data-gallery-src="assets/k3abdayr/logo_1.jpeg"
@@ -265,7 +274,7 @@
               <span class="lang-en">MEDIA PRODUCTION &amp; MARKETING</span>
               <span class="lang-ar">الإنتاج الإعلامي والتسويق</span>
             </div>
-            <img src="assets/brand/promedia_logo.png"
+            <img loading="lazy" decoding="async" src="assets/brand/promedia_logo.png"
                  alt="ProMedia Official Logo"
                  class="show-card-logo"
                  style="background: #0B0E1B; padding: 1.75rem; border-radius: 16px;"
@@ -291,7 +300,7 @@
 
           <div class="outro-cinematic-stage">
             <div class="outro-large-video-player">
-              <video controls playsinline webkit-playsinline="true" x5-playsinline="true" preload="metadata" poster="assets/og-preview.jpg" class="outro-main-video-el">
+              <video controls playsinline webkit-playsinline="true" x5-playsinline="true" preload="none" disablePictureInPicture controlsList="nodownload" poster="assets/og-preview.jpg" class="outro-main-video-el">
                 <source src="assets/video/promedia_promo.mp4" type="video/mp4">
               </video>
             </div>
@@ -361,17 +370,17 @@
 
           <div class="creators-gallery-stack">
             <div class="creator-thumb">
-              <img src="assets/mazen/mazen_2.jpeg" alt="Mazen" data-gallery-src="assets/mazen/mazen_2.jpeg" data-gallery-title-en="Mazen — Creator & Host" data-gallery-title-ar="مازن — صانع محتوى ومقدم البرنامج">
+              <img loading="lazy" decoding="async" src="assets/mazen/mazen_2.jpeg" alt="Mazen" data-gallery-src="assets/mazen/mazen_2.jpeg" data-gallery-title-en="Mazen — Creator & Host" data-gallery-title-ar="مازن — صانع محتوى ومقدم البرنامج">
               <span class="creator-thumb-name lang-en">Mazen</span>
               <span class="creator-thumb-name lang-ar">مازن</span>
             </div>
             <div class="creator-thumb">
-              <img src="assets/moaz/moaz_4.jpeg" alt="Moaz" data-gallery-src="assets/moaz/moaz_4.jpeg" data-gallery-title-en="Moaz — Creator & Host" data-gallery-title-ar="معاذ — صانع محتوى ومقدم البرنامج">
+              <img loading="lazy" decoding="async" src="assets/moaz/moaz_4.jpeg" alt="Moaz" data-gallery-src="assets/moaz/moaz_4.jpeg" data-gallery-title-en="Moaz — Creator & Host" data-gallery-title-ar="معاذ — صانع محتوى ومقدم البرنامج">
               <span class="creator-thumb-name lang-en">Moaz</span>
               <span class="creator-thumb-name lang-ar">معاذ</span>
             </div>
             <div class="creator-thumb" style="grid-column: span 2;">
-              <img src="assets/mazen/mazen_1.jpeg" alt="Mazen & Moaz" data-gallery-src="assets/mazen/mazen_1.jpeg" data-gallery-title-en="Mazen & Moaz — The Zozat" data-gallery-title-ar="مازن ومعاذ — الزوزات">
+              <img loading="lazy" decoding="async" src="assets/mazen/mazen_1.jpeg" alt="Mazen & Moaz" data-gallery-src="assets/mazen/mazen_1.jpeg" data-gallery-title-en="Mazen & Moaz — The Zozat" data-gallery-title-ar="مازن ومعاذ — الزوزات">
               <span class="creator-thumb-name lang-en">Brotherly Chemistry (The Zozat)</span>
               <span class="creator-thumb-name lang-ar">كيمياء الإخوة (الزوزات)</span>
             </div>
@@ -387,7 +396,7 @@
       <div class="slide-container">
         <div class="elhagan-grid">
           <div class="elhagan-portrait-frame">
-            <img src="assets/elhagan/elhagan_1.jpeg" alt="Mohamed Elhagan" data-gallery-src="assets/elhagan/elhagan_1.jpeg" data-gallery-title-en="Mohamed Elhagan — Director & Content Lead" data-gallery-title-ar="محمد الهجان — مخرج وصانع محتوى">
+            <img loading="lazy" decoding="async" src="assets/elhagan/elhagan_1.jpeg" alt="Mohamed Elhagan" data-gallery-src="assets/elhagan/elhagan_1.jpeg" data-gallery-title-en="Mohamed Elhagan — Director & Content Lead" data-gallery-title-ar="محمد الهجان — مخرج وصانع محتوى">
           </div>
 
           <div class="elhagan-content-col">
@@ -472,17 +481,17 @@
           <p class="season-desc lang-ar" style="margin-bottom: 1.5rem;">توثيق ميداني شامل واستكشاف لأبرز معالم تركيا، حظي بتفاعل جماهيري استثنائي وملايين المشاهدات عبر المنصات.</p>
 
           <div class="media-photo-grid">
-            <img src="assets/turkey/turkey_1.jpeg" alt="Turkey 1" data-gallery-src="assets/turkey/turkey_1.jpeg" data-gallery-title-en="Season 1 — Turkey" data-gallery-title-ar="الموسم الأول — تركيا">
-            <img src="assets/turkey/turkey_2.jpeg" alt="Turkey 2" data-gallery-src="assets/turkey/turkey_2.jpeg" data-gallery-title-en="Season 1 — Turkey" data-gallery-title-ar="الموسم الأول — تركيا">
-            <img src="assets/turkey/turkey_3.jpeg" alt="Turkey 3" data-gallery-src="assets/turkey/turkey_3.jpeg" data-gallery-title-en="Season 1 — Turkey" data-gallery-title-ar="الموسم الأول — تركيا">
-            <img src="assets/turkey/turkey_4.jpeg" alt="Turkey 4" data-gallery-src="assets/turkey/turkey_4.jpeg" data-gallery-title-en="Season 1 — Turkey" data-gallery-title-ar="الموسم الأول — تركيا">
-            <img src="assets/turkey/turkey_5.jpeg" alt="Turkey 5" data-gallery-src="assets/turkey/turkey_5.jpeg" data-gallery-title-en="Season 1 — Turkey" data-gallery-title-ar="الموسم الأول — تركيا">
-            <img src="assets/turkey/turkey_6.jpeg" alt="Turkey 6" data-gallery-src="assets/turkey/turkey_6.jpeg" data-gallery-title-en="Season 1 — Turkey" data-gallery-title-ar="الموسم الأول — تركيا">
+            <img loading="lazy" decoding="async" src="assets/turkey/turkey_1.jpeg" alt="Turkey 1" data-gallery-src="assets/turkey/turkey_1.jpeg" data-gallery-title-en="Season 1 — Turkey" data-gallery-title-ar="الموسم الأول — تركيا">
+            <img loading="lazy" decoding="async" src="assets/turkey/turkey_2.jpeg" alt="Turkey 2" data-gallery-src="assets/turkey/turkey_2.jpeg" data-gallery-title-en="Season 1 — Turkey" data-gallery-title-ar="الموسم الأول — تركيا">
+            <img loading="lazy" decoding="async" src="assets/turkey/turkey_3.jpeg" alt="Turkey 3" data-gallery-src="assets/turkey/turkey_3.jpeg" data-gallery-title-en="Season 1 — Turkey" data-gallery-title-ar="الموسم الأول — تركيا">
+            <img loading="lazy" decoding="async" src="assets/turkey/turkey_4.jpeg" alt="Turkey 4" data-gallery-src="assets/turkey/turkey_4.jpeg" data-gallery-title-en="Season 1 — Turkey" data-gallery-title-ar="الموسم الأول — تركيا">
+            <img loading="lazy" decoding="async" src="assets/turkey/turkey_5.jpeg" alt="Turkey 5" data-gallery-src="assets/turkey/turkey_5.jpeg" data-gallery-title-en="Season 1 — Turkey" data-gallery-title-ar="الموسم الأول — تركيا">
+            <img loading="lazy" decoding="async" src="assets/turkey/turkey_6.jpeg" alt="Turkey 6" data-gallery-src="assets/turkey/turkey_6.jpeg" data-gallery-title-en="Season 1 — Turkey" data-gallery-title-ar="الموسم الأول — تركيا">
           </div>
 
           <div class="video-cards-row" style="margin-top: 1.25rem;">
             <a href="https://www.instagram.com/reel/DJbsIlFt7pt/?stkn=MWFwbTR3M2M4Yjg0cw==" target="_blank" rel="noopener noreferrer" class="mini-video-card">
-              <div class="mvc-thumb"><img src="assets/turkey/turkey_1.jpeg" alt="Turkey Premiere"><div class="mvc-play"><i class="fa-solid fa-play"></i></div></div>
+              <div class="mvc-thumb"><img loading="lazy" decoding="async" src="assets/turkey/turkey_1.jpeg" alt="Turkey Premiere"><div class="mvc-play"><i class="fa-solid fa-play"></i></div></div>
               <div class="mvc-info">
                 <span class="mvc-tag"><i class="fa-brands fa-instagram"></i> <span class="lang-en">Reel</span><span class="lang-ar">مقطع ريل</span></span>
                 <span class="mvc-title lang-en">Turkey Premiere Kickoff</span>
@@ -490,7 +499,7 @@
               </div>
             </a>
             <a href="https://www.instagram.com/reel/DJ2WIpBtAWx/?stkn=MTAzbjRseGQ0dmZjaA==" target="_blank" rel="noopener noreferrer" class="mini-video-card">
-              <div class="mvc-thumb"><img src="assets/turkey/turkey_3.jpeg" alt="Cappadocia"><div class="mvc-play"><i class="fa-solid fa-play"></i></div></div>
+              <div class="mvc-thumb"><img loading="lazy" decoding="async" src="assets/turkey/turkey_3.jpeg" alt="Cappadocia"><div class="mvc-play"><i class="fa-solid fa-play"></i></div></div>
               <div class="mvc-info">
                 <span class="mvc-tag"><i class="fa-brands fa-instagram"></i> <span class="lang-en">Reel</span><span class="lang-ar">مقطع ريل</span></span>
                 <span class="mvc-title lang-en">Cappadocia Adventure</span>
@@ -498,7 +507,7 @@
               </div>
             </a>
             <a href="https://www.instagram.com/reel/DKFqgMftdkY/?stkn=ODdrdDd2MzNqNTls" target="_blank" rel="noopener noreferrer" class="mini-video-card">
-              <div class="mvc-thumb"><img src="assets/turkey/turkey_7.jpeg" alt="Turkey Experiences"><div class="mvc-play"><i class="fa-solid fa-play"></i></div></div>
+              <div class="mvc-thumb"><img loading="lazy" decoding="async" src="assets/turkey/turkey_7.jpeg" alt="Turkey Experiences"><div class="mvc-play"><i class="fa-solid fa-play"></i></div></div>
               <div class="mvc-info">
                 <span class="mvc-tag"><i class="fa-brands fa-instagram"></i> <span class="lang-en">Reel</span><span class="lang-ar">مقطع ريل</span></span>
                 <span class="mvc-title lang-en">Memories &amp; Experiences</span>
@@ -506,7 +515,7 @@
               </div>
             </a>
             <a href="https://www.instagram.com/reel/DK0HxE3tpMm/?stkn=OGViYjk2bTA0ZW81" target="_blank" rel="noopener noreferrer" class="mini-video-card">
-              <div class="mvc-thumb"><img src="assets/turkey/turkey_9.jpeg" alt="Turkey Finale"><div class="mvc-play"><i class="fa-solid fa-play"></i></div></div>
+              <div class="mvc-thumb"><img loading="lazy" decoding="async" src="assets/turkey/turkey_9.jpeg" alt="Turkey Finale"><div class="mvc-play"><i class="fa-solid fa-play"></i></div></div>
               <div class="mvc-info">
                 <span class="mvc-tag"><i class="fa-brands fa-instagram"></i> <span class="lang-en">Reel</span><span class="lang-ar">مقطع ريل</span></span>
                 <span class="mvc-title lang-en">Season 1 Finale</span>
@@ -532,17 +541,17 @@
           <p class="season-desc lang-ar" style="margin-bottom: 1.5rem;">توسع نطاق الإنتاج والوجهات عبر مدن وعواصم أوروبية (ألمانيا وفرنسا وغيرها)، وتوثيق قصص وتحديات تفاعل معها الملايين.</p>
 
           <div class="media-photo-grid">
-            <img src="assets/europe/europe_1.jpeg" alt="Europe 1" data-gallery-src="assets/europe/europe_1.jpeg" data-gallery-title-en="Season 2 — Europe" data-gallery-title-ar="الموسم الثاني — أوروبا">
-            <img src="assets/europe/europe_2.jpeg" alt="Europe 2" data-gallery-src="assets/europe/europe_2.jpeg" data-gallery-title-en="Season 2 — Europe" data-gallery-title-ar="الموسم الثاني — أوروبا">
-            <img src="assets/europe/europe_3.jpeg" alt="Europe 3" data-gallery-src="assets/europe/europe_3.jpeg" data-gallery-title-en="Season 2 — Europe" data-gallery-title-ar="الموسم الثاني — أوروبا">
-            <img src="assets/europe/europe_4.jpeg" alt="Europe 4" data-gallery-src="assets/europe/europe_4.jpeg" data-gallery-title-en="Season 2 — Europe" data-gallery-title-ar="الموسم الثاني — أوروبا">
-            <img src="assets/europe/europe_5.jpeg" alt="Europe 5" data-gallery-src="assets/europe/europe_5.jpeg" data-gallery-title-en="Season 2 — Europe" data-gallery-title-ar="الموسم الثاني — أوروبا">
-            <img src="assets/europe/europe_6.jpeg" alt="Europe 6" data-gallery-src="assets/europe/europe_6.jpeg" data-gallery-title-en="Season 2 — Europe" data-gallery-title-ar="الموسم الثاني — أوروبا">
+            <img loading="lazy" decoding="async" src="assets/europe/europe_1.jpeg" alt="Europe 1" data-gallery-src="assets/europe/europe_1.jpeg" data-gallery-title-en="Season 2 — Europe" data-gallery-title-ar="الموسم الثاني — أوروبا">
+            <img loading="lazy" decoding="async" src="assets/europe/europe_2.jpeg" alt="Europe 2" data-gallery-src="assets/europe/europe_2.jpeg" data-gallery-title-en="Season 2 — Europe" data-gallery-title-ar="الموسم الثاني — أوروبا">
+            <img loading="lazy" decoding="async" src="assets/europe/europe_3.jpeg" alt="Europe 3" data-gallery-src="assets/europe/europe_3.jpeg" data-gallery-title-en="Season 2 — Europe" data-gallery-title-ar="الموسم الثاني — أوروبا">
+            <img loading="lazy" decoding="async" src="assets/europe/europe_4.jpeg" alt="Europe 4" data-gallery-src="assets/europe/europe_4.jpeg" data-gallery-title-en="Season 2 — Europe" data-gallery-title-ar="الموسم الثاني — أوروبا">
+            <img loading="lazy" decoding="async" src="assets/europe/europe_5.jpeg" alt="Europe 5" data-gallery-src="assets/europe/europe_5.jpeg" data-gallery-title-en="Season 2 — Europe" data-gallery-title-ar="الموسم الثاني — أوروبا">
+            <img loading="lazy" decoding="async" src="assets/europe/europe_6.jpeg" alt="Europe 6" data-gallery-src="assets/europe/europe_6.jpeg" data-gallery-title-en="Season 2 — Europe" data-gallery-title-ar="الموسم الثاني — أوروبا">
           </div>
 
           <div class="video-cards-row" style="margin-top: 1.25rem;">
             <a href="https://www.instagram.com/reel/DTBjTeCjHM5/?stkn=dDJ6NzQ5dnFrajl4" target="_blank" rel="noopener noreferrer" class="mini-video-card mini-video-card--featured">
-              <div class="mvc-thumb"><img src="assets/europe/europe_7.jpeg" alt="Germany"><div class="mvc-play"><i class="fa-solid fa-play"></i></div></div>
+              <div class="mvc-thumb"><img loading="lazy" decoding="async" src="assets/europe/europe_7.jpeg" alt="Germany"><div class="mvc-play"><i class="fa-solid fa-play"></i></div></div>
               <div class="mvc-info">
                 <span class="mvc-tag"><i class="fa-brands fa-instagram"></i> <span class="lang-en">Reel</span><span class="lang-ar">مقطع ريل</span></span>
                 <span class="mvc-title lang-en">Germany Episode</span>
@@ -550,7 +559,7 @@
               </div>
             </a>
             <a href="https://www.instagram.com/reel/DTStC9fDFQM/?stkn=MW5qNnBjbTdqcnZ2Zg==" target="_blank" rel="noopener noreferrer" class="mini-video-card mini-video-card--featured">
-              <div class="mvc-thumb"><img src="assets/europe/europe_9.jpeg" alt="France"><div class="mvc-play"><i class="fa-solid fa-play"></i></div></div>
+              <div class="mvc-thumb"><img loading="lazy" decoding="async" src="assets/europe/europe_9.jpeg" alt="France"><div class="mvc-play"><i class="fa-solid fa-play"></i></div></div>
               <div class="mvc-info">
                 <span class="mvc-tag"><i class="fa-brands fa-instagram"></i> <span class="lang-en">Reel</span><span class="lang-ar">مقطع ريل</span></span>
                 <span class="mvc-title lang-en">France Episode</span>
@@ -558,7 +567,7 @@
               </div>
             </a>
             <a href="https://www.instagram.com/reel/DT-uFqhiIgf/?stkn=cDR5MXZweXk5eGdj" target="_blank" rel="noopener noreferrer" class="mini-video-card">
-              <div class="mvc-thumb"><img src="assets/europe/europe_11.jpeg" alt="Europe Highlights"><div class="mvc-play"><i class="fa-solid fa-play"></i></div></div>
+              <div class="mvc-thumb"><img loading="lazy" decoding="async" src="assets/europe/europe_11.jpeg" alt="Europe Highlights"><div class="mvc-play"><i class="fa-solid fa-play"></i></div></div>
               <div class="mvc-info">
                 <span class="mvc-tag"><i class="fa-brands fa-instagram"></i> <span class="lang-en">Reel</span><span class="lang-ar">مقطع ريل</span></span>
                 <span class="mvc-title lang-en">Europe Highlights</span>
@@ -566,7 +575,7 @@
               </div>
             </a>
             <a href="https://www.instagram.com/p/DS8iPn-DMBX/?stkn=MTAwamNjNWRjMmhyeA==" target="_blank" rel="noopener noreferrer" class="mini-video-card">
-              <div class="mvc-thumb"><img src="assets/europe/europe_14.jpeg" alt="Europe Post"><div class="mvc-play"><i class="fa-solid fa-image"></i></div></div>
+              <div class="mvc-thumb"><img loading="lazy" decoding="async" src="assets/europe/europe_14.jpeg" alt="Europe Post"><div class="mvc-play"><i class="fa-solid fa-image"></i></div></div>
               <div class="mvc-info">
                 <span class="mvc-tag"><i class="fa-brands fa-instagram"></i> <span class="lang-en">Post</span><span class="lang-ar">منشور رسمي</span></span>
                 <span class="mvc-title lang-en">Official Travel Post</span>
@@ -587,7 +596,7 @@
           </div>
           <div class="outro-cinematic-stage">
             <div class="outro-large-video-player">
-              <video controls playsinline webkit-playsinline="true" x5-playsinline="true" preload="metadata" poster="assets/turkey/turkey_1.jpeg" class="outro-main-video-el">
+              <video controls playsinline webkit-playsinline="true" x5-playsinline="true" preload="none" disablePictureInPicture controlsList="nodownload" poster="assets/turkey/turkey_1.jpeg" class="outro-main-video-el">
                 <source src="assets/video/outro.mp4" type="video/mp4">
               </video>
             </div>
@@ -620,7 +629,7 @@
         <div class="coop-6-grid">
           <div class="qatar-visual-card">
             <div class="qatar-visual-thumb" data-gallery-src="assets/qatar/qatar_doha_skyline.jpg" data-gallery-title-en="Doha Corniche & West Bay Skyline" data-gallery-title-ar="كورنيش الدوحة وأفق الخليج الغربي">
-              <img src="assets/qatar/qatar_doha_skyline.jpg" alt="Doha Corniche">
+              <img loading="lazy" decoding="async" src="assets/qatar/qatar_doha_skyline.jpg" alt="Doha Corniche">
             </div>
             <div class="qatar-visual-body">
               <h3 class="episode-map-title lang-en">From Sea to Modern Skyline</h3>
@@ -636,7 +645,7 @@
 
           <div class="qatar-visual-card">
             <div class="qatar-visual-thumb" data-gallery-src="assets/qatar/qatar_souq_waqif.jpg" data-gallery-title-en="Souq Waqif — Heritage & Authenticity" data-gallery-title-ar="سوق واقف — عبق التراث والهوية">
-              <img src="assets/qatar/qatar_souq_waqif.jpg" alt="Souq Waqif">
+              <img loading="lazy" decoding="async" src="assets/qatar/qatar_souq_waqif.jpg" alt="Souq Waqif">
             </div>
             <div class="qatar-visual-body">
               <h3 class="episode-map-title lang-en">Heritage, Culture &amp; Warmth</h3>
@@ -652,7 +661,7 @@
 
           <div class="qatar-visual-card">
             <div class="qatar-visual-thumb" data-gallery-src="assets/qatar/qatar_desert.jpg" data-gallery-title-en="Khor Al Adaid — The Inland Sea" data-gallery-title-ar="خور العديد — حيث يلتقي البحر بالصحراء">
-              <img src="assets/qatar/qatar_desert.jpg" alt="Khor Al Adaid">
+              <img loading="lazy" decoding="async" src="assets/qatar/qatar_desert.jpg" alt="Khor Al Adaid">
             </div>
             <div class="qatar-visual-body">
               <h3 class="episode-map-title lang-en">Nature, Desert &amp; Discovery</h3>
@@ -699,7 +708,7 @@
         <div class="qatar-pillars-5">
           <div class="qatar-pillar-card has-photo">
             <div class="pillar-photo-header" data-gallery-src="assets/qatar/qatar_souq_waqif.jpg" data-gallery-title-en="Discover — Souq Waqif" data-gallery-title-ar="الاكتشاف — سوق واقف">
-              <img src="assets/qatar/qatar_souq_waqif.jpg" alt="Discover Qatar">
+              <img loading="lazy" decoding="async" src="assets/qatar/qatar_souq_waqif.jpg" alt="Discover Qatar">
             </div>
             <div class="pillar-photo-body">
               <div class="qatar-pillar-title lang-en">Discover</div>
@@ -711,7 +720,7 @@
 
           <div class="qatar-pillar-card has-photo">
             <div class="pillar-photo-header" data-gallery-src="assets/qatar/qatar_desert.jpg" data-gallery-title-en="Experience — Khor Al Adaid" data-gallery-title-ar="المعايشة — خور العديد">
-              <img src="assets/qatar/qatar_desert.jpg" alt="Experience Qatar">
+              <img loading="lazy" decoding="async" src="assets/qatar/qatar_desert.jpg" alt="Experience Qatar">
             </div>
             <div class="pillar-photo-body">
               <div class="qatar-pillar-title lang-en">Experience</div>
@@ -723,7 +732,7 @@
 
           <div class="qatar-pillar-card has-photo">
             <div class="pillar-photo-header" data-gallery-src="assets/qatar/qatar_faces.jpg" data-gallery-title-en="Connect — People of Qatar" data-gallery-title-ar="التواصل — أهل قطر وقصصهم">
-              <img src="assets/qatar/qatar_faces.jpg" alt="Connect Qatar">
+              <img loading="lazy" decoding="async" src="assets/qatar/qatar_faces.jpg" alt="Connect Qatar">
             </div>
             <div class="pillar-photo-body">
               <div class="qatar-pillar-title lang-en">Connect</div>
@@ -735,7 +744,7 @@
 
           <div class="qatar-pillar-card has-photo">
             <div class="pillar-photo-header" data-gallery-src="assets/qatar/qatar_museums.jpg" data-gallery-title-en="Explore — Museum of Islamic Art" data-gallery-title-ar="الاستكشاف — متحف الفن الإسلامي">
-              <img src="assets/qatar/qatar_museums.jpg" alt="Explore Qatar">
+              <img loading="lazy" decoding="async" src="assets/qatar/qatar_museums.jpg" alt="Explore Qatar">
             </div>
             <div class="pillar-photo-body">
               <div class="qatar-pillar-title lang-en">Explore</div>
@@ -747,7 +756,7 @@
 
           <div class="qatar-pillar-card has-photo">
             <div class="pillar-photo-header" data-gallery-src="assets/qatar/qatar_doha_skyline.jpg" data-gallery-title-en="Inspire — Doha Sunset" data-gallery-title-ar="الإلهام — غروب الدوحة">
-              <img src="assets/qatar/qatar_doha_skyline.jpg" alt="Inspire Qatar">
+              <img loading="lazy" decoding="async" src="assets/qatar/qatar_doha_skyline.jpg" alt="Inspire Qatar">
             </div>
             <div class="pillar-photo-body">
               <div class="qatar-pillar-title lang-en">Inspire</div>
@@ -809,19 +818,19 @@
         <!-- QATAR VISUAL MOODBOARD -->
         <div class="qatar-moodboard-grid">
           <div class="qatar-moodboard-item" data-gallery-src="assets/qatar/qatar_majlis.jpg" data-gallery-title-en="Qatari Hospitality & Majlis" data-gallery-title-ar="الضيافة والمجالس القطرية">
-            <img src="assets/qatar/qatar_majlis.jpg" alt="Qatari Majlis">
+            <img loading="lazy" decoding="async" src="assets/qatar/qatar_majlis.jpg" alt="Qatari Majlis">
             <div class="qatar-moodboard-caption"><span class="lang-en">Hospitality &amp; Majlis</span><span class="lang-ar">الضيافة والمجالس</span></div>
           </div>
           <div class="qatar-moodboard-item" data-gallery-src="assets/qatar/qatar_cuisine.jpg" data-gallery-title-en="Qatari Culinary Heritage" data-gallery-title-ar="المطبخ القطري الأصيل">
-            <img src="assets/qatar/qatar_cuisine.jpg" alt="Qatari Cuisine">
+            <img loading="lazy" decoding="async" src="assets/qatar/qatar_cuisine.jpg" alt="Qatari Cuisine">
             <div class="qatar-moodboard-caption"><span class="lang-en">Qatari Cuisine</span><span class="lang-ar">المطبخ القطري</span></div>
           </div>
           <div class="qatar-moodboard-item" data-gallery-src="assets/qatar/qatar_museums.jpg" data-gallery-title-en="Arts & World-Class Museums" data-gallery-title-ar="الفن والمتاحف العالمية">
-            <img src="assets/qatar/qatar_museums.jpg" alt="Qatar Museums">
+            <img loading="lazy" decoding="async" src="assets/qatar/qatar_museums.jpg" alt="Qatar Museums">
             <div class="qatar-moodboard-caption"><span class="lang-en">Art &amp; Museums</span><span class="lang-ar">الفن والمتاحف</span></div>
           </div>
           <div class="qatar-moodboard-item" data-gallery-src="assets/qatar/qatar_lusail.jpg" data-gallery-title-en="Global Sports & Future Qatar" data-gallery-title-ar="الرياضة العالمية وقطر المستقبل">
-            <img src="assets/qatar/qatar_lusail.jpg" alt="Lusail Qatar">
+            <img loading="lazy" decoding="async" src="assets/qatar/qatar_lusail.jpg" alt="Lusail Qatar">
             <div class="qatar-moodboard-caption"><span class="lang-en">Sports &amp; Innovation</span><span class="lang-ar">الرياضة والابتكار</span></div>
           </div>
         </div>
@@ -846,7 +855,7 @@
         <div class="episodes-10-grid">
           <div class="episode-map-card with-thumb">
             <div class="episode-thumb-box" data-gallery-src="assets/qatar/qatar_souq_waqif.jpg" data-gallery-title-en="Episode 01 — Qatar: Where the Story Began" data-gallery-title-ar="الحلقة 01 — قطر.. من هنا بدأت الحكاية">
-              <img src="assets/qatar/qatar_souq_waqif.jpg" alt="Episode 01">
+              <img loading="lazy" decoding="async" src="assets/qatar/qatar_souq_waqif.jpg" alt="Episode 01">
               <span class="episode-thumb-num">01</span>
             </div>
             <div>
@@ -859,7 +868,7 @@
 
           <div class="episode-map-card with-thumb">
             <div class="episode-thumb-box" data-gallery-src="assets/qatar/qatar_majlis.jpg" data-gallery-title-en="Episode 02 — Qatari Life" data-gallery-title-ar="الحلقة 02 — الحياة القطرية">
-              <img src="assets/qatar/qatar_majlis.jpg" alt="Episode 02">
+              <img loading="lazy" decoding="async" src="assets/qatar/qatar_majlis.jpg" alt="Episode 02">
               <span class="episode-thumb-num">02</span>
             </div>
             <div>
@@ -872,7 +881,7 @@
 
           <div class="episode-map-card with-thumb">
             <div class="episode-thumb-box" data-gallery-src="assets/qatar/qatar_faces.jpg" data-gallery-title-en="Episode 03 — Faces of Qatar" data-gallery-title-ar="الحلقة 03 — وشوش قطر">
-              <img src="assets/qatar/qatar_faces.jpg" alt="Episode 03">
+              <img loading="lazy" decoding="async" src="assets/qatar/qatar_faces.jpg" alt="Episode 03">
               <span class="episode-thumb-num">03</span>
             </div>
             <div>
@@ -885,7 +894,7 @@
 
           <div class="episode-map-card with-thumb">
             <div class="episode-thumb-box" data-gallery-src="assets/qatar/qatar_doha_skyline.jpg" data-gallery-title-en="Episode 04 — Doha: Then & Now" data-gallery-title-ar="الحلقة 04 — الدوحة زمان ودلوقتي">
-              <img src="assets/qatar/qatar_doha_skyline.jpg" alt="Episode 04">
+              <img loading="lazy" decoding="async" src="assets/qatar/qatar_doha_skyline.jpg" alt="Episode 04">
               <span class="episode-thumb-num">04</span>
             </div>
             <div>
@@ -898,7 +907,7 @@
 
           <div class="episode-map-card with-thumb">
             <div class="episode-thumb-box" data-gallery-src="assets/qatar/qatar_desert.jpg" data-gallery-title-en="Episode 05 — Qatar Beyond the City" data-gallery-title-ar="الحلقة 05 — قطر خارج المدينة">
-              <img src="assets/qatar/qatar_desert.jpg" alt="Episode 05">
+              <img loading="lazy" decoding="async" src="assets/qatar/qatar_desert.jpg" alt="Episode 05">
               <span class="episode-thumb-num">05</span>
             </div>
             <div>
@@ -911,7 +920,7 @@
 
           <div class="episode-map-card with-thumb">
             <div class="episode-thumb-box" data-gallery-src="assets/qatar/qatar_cuisine.jpg" data-gallery-title-en="Episode 06 — What to Eat in Qatar?" data-gallery-title-ar="الحلقة 06 — ناكل إيه في قطر؟">
-              <img src="assets/qatar/qatar_cuisine.jpg" alt="Episode 06">
+              <img loading="lazy" decoding="async" src="assets/qatar/qatar_cuisine.jpg" alt="Episode 06">
               <span class="episode-thumb-num">06</span>
             </div>
             <div>
@@ -924,7 +933,7 @@
 
           <div class="episode-map-card with-thumb">
             <div class="episode-thumb-box" data-gallery-src="assets/qatar/qatar_lusail.jpg" data-gallery-title-en="Episode 07 — Qatar on the Global Stage" data-gallery-title-ar="الحلقة 07 — قطر على الساحة العالمية">
-              <img src="assets/qatar/qatar_lusail.jpg" alt="Episode 07">
+              <img loading="lazy" decoding="async" src="assets/qatar/qatar_lusail.jpg" alt="Episode 07">
               <span class="episode-thumb-num">07</span>
             </div>
             <div>
@@ -937,7 +946,7 @@
 
           <div class="episode-map-card with-thumb">
             <div class="episode-thumb-box" data-gallery-src="assets/qatar/qatar_museums.jpg" data-gallery-title-en="Episode 08 — The Creative Side of Qatar" data-gallery-title-ar="الحلقة 08 — الجانب الإبداعي في قطر">
-              <img src="assets/qatar/qatar_museums.jpg" alt="Episode 08">
+              <img loading="lazy" decoding="async" src="assets/qatar/qatar_museums.jpg" alt="Episode 08">
               <span class="episode-thumb-num">08</span>
             </div>
             <div>
@@ -950,7 +959,7 @@
 
           <div class="episode-map-card with-thumb">
             <div class="episode-thumb-box" data-gallery-src="assets/qatar/qatar_lusail.jpg" data-gallery-title-en="Episode 09 — Future Qatar" data-gallery-title-ar="الحلقة 09 — قطر المستقبل">
-              <img src="assets/qatar/qatar_lusail.jpg" alt="Episode 09">
+              <img loading="lazy" decoding="async" src="assets/qatar/qatar_lusail.jpg" alt="Episode 09">
               <span class="episode-thumb-num">09</span>
             </div>
             <div>
@@ -963,7 +972,7 @@
 
           <div class="episode-map-card with-thumb">
             <div class="episode-thumb-box" data-gallery-src="assets/qatar/qatar_doha_skyline.jpg" data-gallery-title-en="Episode 10 — 48 Hours in Qatar" data-gallery-title-ar="الحلقة 10 — 48 ساعة في قطر">
-              <img src="assets/qatar/qatar_doha_skyline.jpg" alt="Episode 10">
+              <img loading="lazy" decoding="async" src="assets/qatar/qatar_doha_skyline.jpg" alt="Episode 10">
               <span class="episode-thumb-num">10</span>
             </div>
             <div>
@@ -997,7 +1006,7 @@
         <div class="cinematic-story-flow">
           <div class="cinematic-photo-card">
             <div class="cpc-img" data-gallery-src="assets/qatar/qatar_faces.jpg" data-gallery-title-en="Power of Story" data-gallery-title-ar="قوة القصة">
-              <img src="assets/qatar/qatar_faces.jpg" alt="Power of Story">
+              <img loading="lazy" decoding="async" src="assets/qatar/qatar_faces.jpg" alt="Power of Story">
             </div>
             <div class="cpc-body">
               <h3 style="font-size: 1.25rem; font-weight: 800; color: #fff; margin-bottom: 0.6rem;" class="lang-en">Power of Story</h3>
@@ -1013,7 +1022,7 @@
 
           <div class="cinematic-photo-card">
             <div class="cpc-img" data-gallery-src="assets/qatar/qatar_museums.jpg" data-gallery-title-en="Power of Visuals" data-gallery-title-ar="قوة الصورة">
-              <img src="assets/qatar/qatar_museums.jpg" alt="Power of Visuals">
+              <img loading="lazy" decoding="async" src="assets/qatar/qatar_museums.jpg" alt="Power of Visuals">
             </div>
             <div class="cpc-body">
               <h3 style="font-size: 1.25rem; font-weight: 800; color: #fff; margin-bottom: 0.6rem;" class="lang-en">Power of Visuals</h3>
@@ -1029,7 +1038,7 @@
 
           <div class="cinematic-photo-card">
             <div class="cpc-img" data-gallery-src="assets/qatar/qatar_doha_skyline.jpg" data-gallery-title-en="Power of Distribution" data-gallery-title-ar="قوة التوزيع">
-              <img src="assets/qatar/qatar_doha_skyline.jpg" alt="Power of Distribution">
+              <img loading="lazy" decoding="async" src="assets/qatar/qatar_doha_skyline.jpg" alt="Power of Distribution">
             </div>
             <div class="cpc-body">
               <h3 style="font-size: 1.25rem; font-weight: 800; color: #fff; margin-bottom: 0.6rem;" class="lang-en">Power of Distribution</h3>
@@ -1185,19 +1194,19 @@
         <!-- REAL VERIFIED SOCIAL PROOF SCREENSHOTS -->
         <div class="social-proof-strip">
           <div class="social-proof-thumb" data-gallery-src="assets/social/proof_1.jpeg" data-gallery-title-en="Verified Reach & Engagement Proof 1" data-gallery-title-ar="إحصائيات موثقة للوصول والتفاعل 1">
-            <img src="assets/social/proof_1.jpeg" alt="Social Proof 1">
+            <img loading="lazy" decoding="async" src="assets/social/proof_1.jpeg" alt="Social Proof 1">
           </div>
           <div class="social-proof-thumb" data-gallery-src="assets/social/proof_2.jpeg" data-gallery-title-en="Verified Reach & Engagement Proof 2" data-gallery-title-ar="إحصائيات موثقة للوصول والتفاعل 2">
-            <img src="assets/social/proof_2.jpeg" alt="Social Proof 2">
+            <img loading="lazy" decoding="async" src="assets/social/proof_2.jpeg" alt="Social Proof 2">
           </div>
           <div class="social-proof-thumb" data-gallery-src="assets/social/proof_3.jpeg" data-gallery-title-en="Verified Reach & Engagement Proof 3" data-gallery-title-ar="إحصائيات موثقة للوصول والتفاعل 3">
-            <img src="assets/social/proof_3.jpeg" alt="Social Proof 3">
+            <img loading="lazy" decoding="async" src="assets/social/proof_3.jpeg" alt="Social Proof 3">
           </div>
           <div class="social-proof-thumb" data-gallery-src="assets/social/proof_4.jpeg" data-gallery-title-en="Verified Reach & Engagement Proof 4" data-gallery-title-ar="إحصائيات موثقة للوصول والتفاعل 4">
-            <img src="assets/social/proof_4.jpeg" alt="Social Proof 4">
+            <img loading="lazy" decoding="async" src="assets/social/proof_4.jpeg" alt="Social Proof 4">
           </div>
           <div class="social-proof-thumb" data-gallery-src="assets/social/proof_5.jpeg" data-gallery-title-en="Verified Reach & Engagement Proof 5" data-gallery-title-ar="إحصائيات موثقة للوصول والتفاعل 5">
-            <img src="assets/social/proof_5.jpeg" alt="Social Proof 5">
+            <img loading="lazy" decoding="async" src="assets/social/proof_5.jpeg" alt="Social Proof 5">
           </div>
         </div>
 
@@ -1293,19 +1302,19 @@
 
         <div class="qatar-moodboard-grid">
           <div class="qatar-moodboard-item" data-gallery-src="assets/qatar/qatar_museums.jpg" data-gallery-title-en="Qatar Museums & Cultural Landmarks" data-gallery-title-ar="متاحف قطر والمعالم الثقافية">
-            <img src="assets/qatar/qatar_museums.jpg" alt="Qatar Museums">
+            <img loading="lazy" decoding="async" src="assets/qatar/qatar_museums.jpg" alt="Qatar Museums">
             <div class="qatar-moodboard-caption"><span class="lang-en">Qatar Museums</span><span class="lang-ar">متاحف قطر</span></div>
           </div>
           <div class="qatar-moodboard-item" data-gallery-src="assets/qatar/qatar_souq_waqif.jpg" data-gallery-title-en="Heritage & Cultural Destinations" data-gallery-title-ar="الوجهات التراثية والثقافية">
-            <img src="assets/qatar/qatar_souq_waqif.jpg" alt="Heritage Destinations">
+            <img loading="lazy" decoding="async" src="assets/qatar/qatar_souq_waqif.jpg" alt="Heritage Destinations">
             <div class="qatar-moodboard-caption"><span class="lang-en">Heritage &amp; Culture</span><span class="lang-ar">التراث والثقافة</span></div>
           </div>
           <div class="qatar-moodboard-item" data-gallery-src="assets/qatar/qatar_lusail.jpg" data-gallery-title-en="Sports & Modern Landmarks" data-gallery-title-ar="المعالم الرياضية والحديثة">
-            <img src="assets/qatar/qatar_lusail.jpg" alt="Sports Landmarks">
+            <img loading="lazy" decoding="async" src="assets/qatar/qatar_lusail.jpg" alt="Sports Landmarks">
             <div class="qatar-moodboard-caption"><span class="lang-en">Global Sports &amp; Events</span><span class="lang-ar">الرياضة والفعاليات</span></div>
           </div>
           <div class="qatar-moodboard-item" data-gallery-src="assets/qatar/qatar_majlis.jpg" data-gallery-title-en="Hospitality & Luxury Experiences" data-gallery-title-ar="الضيافة والتجارب الراقية">
-            <img src="assets/qatar/qatar_majlis.jpg" alt="Hospitality">
+            <img loading="lazy" decoding="async" src="assets/qatar/qatar_majlis.jpg" alt="Hospitality">
             <div class="qatar-moodboard-caption"><span class="lang-en">Hospitality &amp; Dining</span><span class="lang-ar">الضيافة والسياحة</span></div>
           </div>
         </div>
@@ -1399,19 +1408,19 @@
 
         <div class="qatar-moodboard-grid">
           <div class="qatar-moodboard-item" data-gallery-src="assets/qatar/qatar_doha_skyline.jpg" data-gallery-title-en="Historic & Modern Doha" data-gallery-title-ar="الدوحة التاريخية والحديثة">
-            <img src="assets/qatar/qatar_doha_skyline.jpg" alt="Doha">
+            <img loading="lazy" decoding="async" src="assets/qatar/qatar_doha_skyline.jpg" alt="Doha">
             <div class="qatar-moodboard-caption"><span class="lang-en">Historic &amp; Modern Doha</span><span class="lang-ar">الدوحة التاريخية والحديثة</span></div>
           </div>
           <div class="qatar-moodboard-item" data-gallery-src="assets/qatar/qatar_faces.jpg" data-gallery-title-en="Local Personalities" data-gallery-title-ar="الشخصيات المحلية">
-            <img src="assets/qatar/qatar_faces.jpg" alt="Local People">
+            <img loading="lazy" decoding="async" src="assets/qatar/qatar_faces.jpg" alt="Local People">
             <div class="qatar-moodboard-caption"><span class="lang-en">Local Personalities</span><span class="lang-ar">الشخصيات المحلية</span></div>
           </div>
           <div class="qatar-moodboard-item" data-gallery-src="assets/qatar/qatar_cuisine.jpg" data-gallery-title-en="Culinary Experiences" data-gallery-title-ar="تجارب الطعام القطري">
-            <img src="assets/qatar/qatar_cuisine.jpg" alt="Cuisine">
+            <img loading="lazy" decoding="async" src="assets/qatar/qatar_cuisine.jpg" alt="Cuisine">
             <div class="qatar-moodboard-caption"><span class="lang-en">Culinary Experiences</span><span class="lang-ar">الطعام والضيافة</span></div>
           </div>
           <div class="qatar-moodboard-item" data-gallery-src="assets/qatar/qatar_desert.jpg" data-gallery-title-en="Nature & Desert Adventures" data-gallery-title-ar="الطبيعة والمغامرات الصحراوية">
-            <img src="assets/qatar/qatar_desert.jpg" alt="Desert Adventures">
+            <img loading="lazy" decoding="async" src="assets/qatar/qatar_desert.jpg" alt="Desert Adventures">
             <div class="qatar-moodboard-caption"><span class="lang-en">Nature &amp; Adventures</span><span class="lang-ar">الطبيعة والمغامرات</span></div>
           </div>
         </div>
@@ -1519,9 +1528,9 @@
           </div>
 
           <div style="display: flex; justify-content: center; align-items: center; gap: 1.5rem; margin: 1.5rem 0; flex-wrap: wrap;">
-            <img src="assets/brand/promedia_logo.png" alt="ProMedia" style="height: 64px; object-fit: contain;">
+            <img loading="lazy" decoding="async" src="assets/brand/promedia_logo.png" alt="ProMedia" style="height: 64px; object-fit: contain;">
             <span style="font-size: 1.6rem; color: var(--accent-orange); font-weight: 800;">×</span>
-            <img src="assets/k3abdayr/logo_1.jpeg" alt="K3ab Dayr" style="height: 64px; border-radius: 12px; object-fit: cover;">
+            <img loading="lazy" decoding="async" src="assets/k3abdayr/logo_1.jpeg" alt="K3ab Dayr" style="height: 64px; border-radius: 12px; object-fit: cover;">
           </div>
 
           <h2 class="slide-title-arabic lang-en" style="max-width: 900px; margin: 0 auto 1.25rem;">
@@ -1540,7 +1549,7 @@
         </div>
 
         <div style="max-width: 760px; margin: 0 auto 1.75rem; border-radius: 18px; overflow: hidden; border: 1px solid rgba(255,255,255,0.16); cursor: pointer;" data-gallery-src="assets/og-preview.jpg" data-gallery-title-en="K3AB DAYR × QATAR" data-gallery-title-ar="كعب داير × قطر">
-          <img src="assets/og-preview.jpg" alt="K3AB DAYR × QATAR" style="width: 100%; display: block;">
+          <img loading="lazy" decoding="async" src="assets/og-preview.jpg" alt="K3AB DAYR × QATAR" style="width: 100%; display: block;">
         </div>
 
         <div style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.14); border-radius: 20px; padding: 2rem; max-width: 760px; margin: 0 auto;">
@@ -1593,6 +1602,6 @@
   </div>
 
   <!-- Scripts -->
-  <script src="js/app.js?v=8"></script>
+  <script src="js/app.js?v=9" defer></script>
 </body>
 </html>

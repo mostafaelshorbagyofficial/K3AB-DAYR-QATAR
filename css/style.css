@@ -4,7 +4,7 @@
    Editorial • Film Deck • Luxury Travel • Human Storytelling
    ========================================================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Alexandria:wght@200;300;400;500;600;700;800;900&family=Amiri:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+/* Fonts loaded via non-blocking <link rel="preconnect"> in index.html for instant mobile First Contentful Paint */
 
 :root {
   /* Official Brand Identity & Color System */
@@ -4587,5 +4587,92 @@ html[dir="rtl"] .trio-feature-item::before {
   }
   .social-proof-strip {
     grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+/* ==========================================================================
+   MOBILE PERFORMANCE ENGINE (ANDROID & IOS / IPHONE SAFARI + CHROME)
+   ========================================================================== */
+
+/* Skip layout & paint work for off-screen slides until scrolled near */
+.slide-section:not(.cover-section) {
+  content-visibility: auto;
+  contain-intrinsic-size: 1px 850px;
+}
+
+/* Instant tap response (zero 300ms delay) & clean mobile touch feel */
+a,
+button,
+.nav-timeline-dot,
+.qatar-visual-thumb,
+.pillar-photo-header,
+.episode-thumb-box,
+.qatar-moodboard-item,
+.social-proof-thumb,
+.mini-video-card,
+.closing-contact-btn {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Smooth momentum scrolling on iOS & prevent rubber-band jank */
+html,
+body {
+  overscroll-behavior-y: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Safe-area support for iPhone Notch / Dynamic Island / Home Indicator */
+.top-navbar {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.closing-section {
+  padding-bottom: calc(3.5rem + env(safe-area-inset-bottom, 0px));
+}
+
+/* Reduce GPU overdraw on mobile by disabling heavy card backdrop-filter blur */
+@media (max-width: 768px) {
+  .qatar-pillar-card,
+  .reach-hero-banner,
+  .next-step-card,
+  .cinematic-photo-card,
+  .cinematic-beat-card {
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+
+  .qatar-pillar-card,
+  .cinematic-photo-card,
+  .cinematic-beat-card {
+    background: rgba(20, 25, 47, 0.92);
+  }
+
+  .reach-hero-banner,
+  .next-step-card {
+    background: rgba(18, 24, 56, 0.88);
+  }
+
+  /* Disable hover scale transforms on touch devices to avoid sticky hover repaints */
+  .qatar-visual-card:hover .qatar-visual-thumb img,
+  .qatar-pillar-card.has-photo:hover .pillar-photo-header img,
+  .episode-map-card.with-thumb:hover .episode-thumb-box img,
+  .qatar-moodboard-item:hover img,
+  .cinematic-photo-card:hover .cpc-img img,
+  .social-proof-thumb:hover img {
+    transform: none;
+  }
+}
+
+/* Respect OS-level reduced motion preference on Android & iOS */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }

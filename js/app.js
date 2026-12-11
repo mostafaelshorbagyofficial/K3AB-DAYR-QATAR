@@ -333,30 +333,51 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // Video Players Fullscreen & Viewport Restorer (Promo + Outro)
-  document.querySelectorAll('.outro-main-video-el').forEach(videoEl => {
-    videoEl.setAttribute('playsinline', '');
-    videoEl.setAttribute('webkit-playsinline', 'true');
-    videoEl.setAttribute('x5-playsinline', 'true');
+  // Video Players Fullscreen, Auto-Pause Offscreen & Single-Playback Guard (Android & iOS)
+  const allVideos = Array.from(document.querySelectorAll('.outro-main-video-el'));
+  if (allVideos.length > 0) {
+    const videoVisibilityObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting && !entry.target.paused) {
+          entry.target.pause();
+        }
+      });
+    }, { threshold: 0.15 });
 
-    const restorePlayerLayout = () => {
-      document.body.style.overflow = '';
-      document.body.style.overflowX = 'hidden';
-      document.documentElement.style.overflow = '';
-      document.documentElement.style.overflowX = 'hidden';
-      videoEl.style.width = '100%';
-      videoEl.style.height = '100%';
-      videoEl.style.objectFit = 'contain';
-    };
+    allVideos.forEach(videoEl => {
+      videoEl.setAttribute('playsinline', '');
+      videoEl.setAttribute('webkit-playsinline', 'true');
+      videoEl.setAttribute('x5-playsinline', 'true');
+      videoVisibilityObserver.observe(videoEl);
 
-    document.addEventListener('fullscreenchange', () => {
-      if (!document.fullscreenElement && !document.webkitFullscreenElement) restorePlayerLayout();
+      // Pause any other playing video to keep mobile decoder memory low
+      videoEl.addEventListener('play', () => {
+        allVideos.forEach(other => {
+          if (other !== videoEl && !other.paused) {
+            other.pause();
+          }
+        });
+      });
+
+      const restorePlayerLayout = () => {
+        document.body.style.overflow = '';
+        document.body.style.overflowX = 'hidden';
+        document.documentElement.style.overflow = '';
+        document.documentElement.style.overflowX = 'hidden';
+        videoEl.style.width = '100%';
+        videoEl.style.height = '100%';
+        videoEl.style.objectFit = 'contain';
+      };
+
+      document.addEventListener('fullscreenchange', () => {
+        if (!document.fullscreenElement && !document.webkitFullscreenElement) restorePlayerLayout();
+      });
+      document.addEventListener('webkitfullscreenchange', () => {
+        if (!document.webkitFullscreenElement) restorePlayerLayout();
+      });
+      videoEl.addEventListener('webkitendfullscreen', restorePlayerLayout);
     });
-    document.addEventListener('webkitfullscreenchange', () => {
-      if (!document.webkitFullscreenElement) restorePlayerLayout();
-    });
-    videoEl.addEventListener('webkitendfullscreen', restorePlayerLayout);
-  });
+  }
 
   // Default to Arabic on load
   let initialLang = 'ar';

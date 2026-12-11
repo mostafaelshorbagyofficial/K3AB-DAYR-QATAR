@@ -4593,13 +4593,12 @@ html[dir="rtl"] .trio-feature-item::before {
 
 
 /* ==========================================================================
-   MOBILE PERFORMANCE ENGINE (ANDROID & IOS / IPHONE SAFARI + CHROME)
+   MOBILE PERFORMANCE & SILKY VERTICAL SCROLL ENGINE (ANDROID & IOS)
    ========================================================================== */
 
-/* Skip layout & paint work for off-screen slides until scrolled near */
-.slide-section:not(.cover-section) {
-  content-visibility: auto;
-  contain-intrinsic-size: 1px 850px;
+/* Smooth vertical landing right below fixed navbar */
+.slide-section {
+  scroll-margin-top: var(--nav-height);
 }
 
 /* Instant tap response (zero 300ms delay) & clean mobile touch feel */
@@ -4617,11 +4616,35 @@ button,
   -webkit-tap-highlight-color: transparent;
 }
 
-/* Smooth momentum scrolling on iOS & prevent rubber-band jank */
-html,
+/* Native butter-smooth downward vertical scrolling on iOS Safari & Android Chrome */
+html {
+  overflow-x: clip;
+  overflow-y: auto;
+  scroll-behavior: smooth;
+}
+
 body {
-  overscroll-behavior-y: none;
+  overflow-x: clip;
+  overflow-y: visible;
   -webkit-overflow-scrolling: touch;
+}
+
+/* Subtle Scroll-Down Hint Cue */
+.scroll-down-cue {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1.25rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--warm-cream);
+  opacity: 0.85;
+  animation: gentleBounceDown 2s ease-in-out infinite;
+}
+
+@keyframes gentleBounceDown {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(6px); }
 }
 
 /* Safe-area support for iPhone Notch / Dynamic Island / Home Indicator */

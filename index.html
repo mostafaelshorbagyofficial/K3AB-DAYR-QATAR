@@ -43,7 +43,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;600;700;800;900&family=Outfit:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap">
 
   <!-- Stylesheets -->
-  <link rel="stylesheet" href="css/style.css?v=10">
+  <link rel="stylesheet" href="css/style.css?v=11">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body>
@@ -98,8 +98,8 @@
       <div class="nav-counter">
         <span class="nav-counter-current">01</span> / <span class="nav-counter-total">19</span>
       </div>
-      <button class="nav-btn" id="prevSlideBtn" title="الشريحة السابقة"><i class="fa-solid fa-arrow-left"></i></button>
-      <button class="nav-btn" id="nextSlideBtn" title="الشريحة التالية"><i class="fa-solid fa-arrow-right"></i></button>
+      <button class="nav-btn" id="prevSlideBtn" title="الشريحة السابقة"><i class="fa-solid fa-arrow-up"></i></button>
+      <button class="nav-btn" id="nextSlideBtn" title="الشريحة التالية"><i class="fa-solid fa-arrow-down"></i></button>
       <button class="nav-btn" id="fullscreenBtn" title="ملء الشاشة"><i class="fa-solid fa-expand"></i></button>
     </div>
   </header>
@@ -139,9 +139,16 @@
 
           <div class="promedia-action-box">
             <a href="#slide-01" class="promedia-enter-btn" id="enterPresentationBtn">
-              <span class="lang-en">ENTER PRESENTATION <i class="fa-solid fa-arrow-right"></i></span>
-              <span class="lang-ar">ابدأ العرض التقديمي <i class="fa-solid fa-arrow-left"></i></span>
+              <span class="lang-en">SCROLL TO START <i class="fa-solid fa-arrow-down"></i></span>
+              <span class="lang-ar">ابدأ العرض التقديمي <i class="fa-solid fa-arrow-down"></i></span>
             </a>
+            <div>
+              <span class="scroll-down-cue">
+                <i class="fa-solid fa-angles-down"></i>
+                <span class="lang-en">Scroll down to explore</span>
+                <span class="lang-ar">اسحب للأسفل لتصفح العرض</span>
+              </span>
+            </div>
           </div>
         </div>
       </div>

@@ -5021,3 +5021,312 @@ body {
     height: 155px;
   }
 }
+
+
+/* ==========================================================================
+   MULTI-DEVICE RESPONSIVE DIMENSIONS SYSTEM
+   Small Phones (<=400px) | Phones (<=768px) | Tablets (<=1024px) | Desktop
+   ========================================================================== */
+
+/* Dynamic viewport height for iOS Safari / Android Chrome address bar */
+.promedia-intro-section,
+.cover-section,
+.closing-section {
+  min-height: 100dvh;
+}
+
+/* Global safe box sizing & media containment across all viewports */
+.slide-container,
+.slide-section,
+.episode-acc-card,
+.season-table-card,
+.director-vision-card,
+.deliverable-card,
+.partner-entity-card,
+.coop-card,
+.model-tier-card,
+.timeline-phase-card,
+.qatar-visual-card,
+.qatar-pillar-card,
+.cinematic-photo-card {
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+/* ── Tablet & iPad (769px – 1024px) ── */
+@media (max-width: 1024px) {
+  .slide-section {
+    padding: 4rem 1.5rem;
+  }
+
+  .show-grid,
+  .zozat-profile-grid,
+  .elhagan-grid,
+  .season-summary-wrap {
+    grid-template-columns: 1fr !important;
+    gap: 1.75rem !important;
+  }
+
+  .elhagan-portrait-frame {
+    max-width: 360px;
+    margin: 0 auto;
+  }
+
+  .episode-accordion-list {
+    grid-template-columns: 1fr !important;
+  }
+
+  .qatar-pillars-5,
+  .next-steps-list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .deliverables-grid,
+  .value-8-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .nav-timeline-container {
+    display: none;
+  }
+}
+
+/* ── All Smartphones (Android & iPhone <= 768px) ── */
+@media (max-width: 768px) {
+  :root {
+    --nav-height: 54px;
+  }
+
+  /* Clean single-line mobile navbar — zero wrapping or crowding */
+  .top-navbar {
+    padding: 0 0.75rem !important;
+    padding-top: env(safe-area-inset-top, 0px) !important;
+    height: calc(var(--nav-height) + env(safe-area-inset-top, 0px)) !important;
+    gap: 0.4rem !important;
+  }
+
+  .nav-brand-group {
+    gap: 0.45rem !important;
+    min-width: 0;
+    flex-shrink: 1;
+  }
+
+  .nav-brand-badge {
+    display: none !important;
+  }
+
+  .nav-brand-title {
+    font-size: 0.88rem !important;
+    white-space: nowrap !important;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .nav-actions {
+    gap: 0.3rem !important;
+    flex-shrink: 0;
+  }
+
+  #fullscreenBtn {
+    display: none !important;
+  }
+
+  .nav-counter {
+    font-size: 0.78rem !important;
+    white-space: nowrap;
+    margin: 0 0.15rem !important;
+  }
+
+  .nav-btn {
+    width: 30px !important;
+    height: 30px !important;
+    font-size: 0.75rem !important;
+  }
+
+  .presentation-wrapper {
+    padding-top: calc(var(--nav-height) + env(safe-area-inset-top, 0px)) !important;
+  }
+
+  /* Intro & Cover balanced vertical rhythm */
+  .promedia-intro-section {
+    min-height: calc(100dvh - var(--nav-height)) !important;
+    padding: 2.5rem 1rem 3rem !important;
+  }
+
+  .promedia-hero-logo {
+    max-width: 155px !important;
+  }
+
+  .promedia-hero-title {
+    font-size: clamp(1.75rem, 7vw, 2.35rem) !important;
+    line-height: 1.25 !important;
+  }
+
+  .promedia-hero-sub {
+    font-size: 0.92rem !important;
+    line-height: 1.6 !important;
+  }
+
+  .cover-main-title {
+    font-size: clamp(1.85rem, 7.5vw, 2.45rem) !important;
+    line-height: 1.25 !important;
+  }
+
+  .cover-tagline {
+    font-size: 1.05rem !important;
+  }
+
+  .cover-lead-desc {
+    font-size: 0.92rem !important;
+    line-height: 1.65 !important;
+  }
+
+  /* Prevent inline grid-column: span 2 from breaking mobile 1-column grids */
+  .deliverables-grid > *,
+  .partner-entity-card,
+  .creators-gallery-stack > * {
+    grid-column: auto !important;
+  }
+
+  .deliverables-grid,
+  .value-8-grid,
+  .coop-6-grid,
+  .partners-grid,
+  .timeline-phases-grid,
+  .models-4-grid,
+  .season-metrics-row,
+  .platforms-4-grid,
+  .qatar-pillars-5,
+  .next-steps-list {
+    grid-template-columns: 1fr !important;
+    gap: 0.95rem !important;
+  }
+
+  .qatar-moodboard-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 0.65rem !important;
+  }
+
+  .creative-arc-strip {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 0.65rem !important;
+  }
+
+  /* Episode Bible Cards crisp mobile proportions */
+  .episode-acc-summary {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 0.75rem !important;
+    padding: 0.9rem !important;
+    position: relative;
+  }
+
+  .episode-acc-summary .episode-thumb-box {
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 16 / 9 !important;
+  }
+
+  .episode-acc-toggle {
+    position: absolute;
+    bottom: 0.95rem;
+    inset-inline-end: 0.9rem;
+  }
+
+  .episode-acc-head-info {
+    padding-inline-end: 2.5rem;
+  }
+
+  .episode-acc-body {
+    padding: 0.25rem 0.9rem 1.15rem !important;
+    gap: 0.75rem !important;
+  }
+
+  .ep-detail-block {
+    padding: 0.8rem 0.85rem !important;
+  }
+
+  .ep-detail-text,
+  .ep-detail-list li {
+    font-size: 0.88rem !important;
+    line-height: 1.6 !important;
+  }
+
+  /* Production summary table & Director vision */
+  .season-table-card {
+    padding: 1.15rem 0.9rem !important;
+    overflow-x: auto;
+  }
+
+  .season-summary-table th,
+  .season-summary-table td {
+    padding: 0.6rem 0.55rem !important;
+    font-size: 0.85rem !important;
+  }
+
+  .director-vision-card {
+    padding: 1.4rem 1.15rem !important;
+  }
+
+  .director-vision-quote {
+    font-size: 0.95rem !important;
+    line-height: 1.75 !important;
+  }
+
+  /* Closing contact buttons full-width stacked cleanly */
+  .closing-contact-grid {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 0.75rem !important;
+  }
+
+  .closing-contact-btn {
+    justify-content: center !important;
+    width: 100% !important;
+    padding: 0.85rem 1.15rem !important;
+    font-size: 0.94rem !important;
+  }
+
+  /* Video cards row & photo galleries */
+  .video-cards-row {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 0.65rem !important;
+  }
+
+  .creators-gallery-stack {
+    grid-template-columns: 1fr 1fr !important;
+    gap: 0.65rem !important;
+  }
+}
+
+/* ── Small Phones (iPhone SE / Compact Android <= 400px) ── */
+@media (max-width: 400px) {
+  .nav-brand-title {
+    font-size: 0.78rem !important;
+  }
+
+  .qatar-flag-icon--nav {
+    width: 20px !important;
+    height: 11px !important;
+  }
+
+  .lang-btn {
+    font-size: 0.68rem !important;
+    padding: 0.16rem 0.38rem !important;
+  }
+
+  .nav-btn {
+    width: 27px !important;
+    height: 27px !important;
+  }
+
+  .qatar-moodboard-grid,
+  .creative-arc-strip,
+  .video-cards-row {
+    grid-template-columns: 1fr !important;
+  }
+
+  .slide-section {
+    padding: 2.75rem 0.7rem 2.25rem !important;
+  }
+}

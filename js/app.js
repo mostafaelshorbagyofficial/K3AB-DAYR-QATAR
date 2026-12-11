@@ -26,43 +26,49 @@ document.addEventListener('DOMContentLoaded', () => {
     navCounterTotal.textContent = String(totalSections).padStart(2, '0');
   }
 
-  // Strictly Separated Bilingual Tooltips (16 Slides)
+  // Strictly Separated Bilingual Tooltips (19 Slides)
   const timelineTitles = {
     en: [
       '01 Cover',
-      '02 Who We Are',
-      '03 Project Concept',
-      '04 Creative Vision',
-      '05 Season Format',
-      '06 Episode Roadmap',
-      '07 Why It\'s Different',
-      '08 Media Deliverables',
-      '09 Reach & Distribution',
-      '10 Partnership Proposal',
-      '11 Potential Partners',
-      '12 What We Deliver',
-      '13 Proposed Timeline',
-      '14 Partnership Models',
-      '15 Next Steps',
-      '16 Closing'
+      '02 ProMedia & Showreel',
+      '03 Mazen & Moaz (The Zozat)',
+      '04 Mohamed Elhagan',
+      '05 Turkey & Europe Seasons',
+      '06 Why Qatar — The Concept',
+      '07 Creative Vision',
+      '08 Season Format',
+      '09 10-Episode Roadmap',
+      '10 Why This Season Is Different',
+      '11 Media Deliverables',
+      '12 Reach & Social Proof',
+      '13 Partnership Proposal',
+      '14 Potential Partners in Qatar',
+      '15 What We Deliver',
+      '16 Proposed Timeline',
+      '17 Partnership Models',
+      '18 Next Steps',
+      '19 Closing'
     ],
     ar: [
       '01 الغلاف',
-      '02 من نحن؟',
-      '03 فكرة المشروع',
-      '04 الرؤية الإبداعية',
-      '05 شكل الموسم',
-      '06 خريطة الحلقات',
-      '07 لماذا هذا الموسم مختلف؟',
-      '08 المخرجات الإعلامية',
-      '09 الانتشار والوصول',
-      '10 مقترح التعاون',
-      '11 شركاء محتملون',
-      '12 ماذا نقدم للشريك؟',
-      '13 الجدول الزمني',
-      '14 نماذج الشراكة',
-      '15 الخطوات التالية',
-      '16 الختام'
+      '02 بروميديا والبرومو الرسمي',
+      '03 مازن ومعاذ (الزوزات)',
+      '04 المخرج محمد الهجان',
+      '05 سابقة الأعمال: تركيا وأوروبا',
+      '06 فكرة المشروع: لماذا قطر؟',
+      '07 الرؤية الإبداعية',
+      '08 شكل الموسم',
+      '09 خريطة الحلقات الـ 10',
+      '10 لماذا هذا الموسم مختلف؟',
+      '11 المخرجات الإعلامية',
+      '12 الانتشار والوصول',
+      '13 مقترح التعاون',
+      '14 شركاء محتملون داخل قطر',
+      '15 ماذا نقدم للشريك؟',
+      '16 الجدول الزمني',
+      '17 نماذج الشراكة',
+      '18 الخطوات التالية',
+      '19 الختام'
     ]
   };
 
@@ -327,21 +333,20 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // Video Player Fullscreen & Viewport Restorer (Android & iOS)
-  const outroVideo = document.querySelector('.outro-main-video-el');
-  if (outroVideo) {
-    outroVideo.setAttribute('playsinline', '');
-    outroVideo.setAttribute('webkit-playsinline', 'true');
-    outroVideo.setAttribute('x5-playsinline', 'true');
+  // Video Players Fullscreen & Viewport Restorer (Promo + Outro)
+  document.querySelectorAll('.outro-main-video-el').forEach(videoEl => {
+    videoEl.setAttribute('playsinline', '');
+    videoEl.setAttribute('webkit-playsinline', 'true');
+    videoEl.setAttribute('x5-playsinline', 'true');
 
     const restorePlayerLayout = () => {
       document.body.style.overflow = '';
       document.body.style.overflowX = 'hidden';
       document.documentElement.style.overflow = '';
       document.documentElement.style.overflowX = 'hidden';
-      outroVideo.style.width = '100%';
-      outroVideo.style.height = '100%';
-      outroVideo.style.objectFit = 'contain';
+      videoEl.style.width = '100%';
+      videoEl.style.height = '100%';
+      videoEl.style.objectFit = 'contain';
     };
 
     document.addEventListener('fullscreenchange', () => {
@@ -350,10 +355,10 @@ document.addEventListener('DOMContentLoaded', () => {
     document.addEventListener('webkitfullscreenchange', () => {
       if (!document.webkitFullscreenElement) restorePlayerLayout();
     });
-    outroVideo.addEventListener('webkitendfullscreen', restorePlayerLayout);
-  }
+    videoEl.addEventListener('webkitendfullscreen', restorePlayerLayout);
+  });
 
-  // Default to Arabic on load (since this proposal is for Qatar / Arab audience)
+  // Default to Arabic on load
   let initialLang = 'ar';
   try {
     const saved = localStorage.getItem('k3abdayr_qatar_lang');

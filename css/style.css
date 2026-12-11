@@ -4319,3 +4319,273 @@ html[dir="rtl"] .trio-feature-item::before {
     text-align: center;
   }
 }
+
+
+/* ==========================================================================
+   QATAR RICH PHOTOGRAPHY CARDS, MOODBOARDS & VISUAL STORYTELLING
+   ========================================================================== */
+.qatar-visual-card {
+  background: var(--bg-card-light);
+  border: 1px solid var(--primary-blue-border);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: var(--shadow-subtle);
+  transition: var(--transition-fast);
+  display: flex;
+  flex-direction: column;
+}
+
+.qatar-visual-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--accent-orange);
+  box-shadow: var(--shadow-medium);
+}
+
+.qatar-visual-thumb {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+}
+
+.qatar-visual-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.45s ease;
+}
+
+.qatar-visual-card:hover .qatar-visual-thumb img {
+  transform: scale(1.06);
+}
+
+.qatar-visual-body {
+  padding: 1.4rem 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  flex: 1;
+}
+
+/* Pillar Card with Photo Header (Slide 07) */
+.qatar-pillar-card.has-photo {
+  padding: 0;
+  overflow: hidden;
+  gap: 0;
+}
+
+.pillar-photo-header {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+}
+
+.pillar-photo-header img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.45s ease;
+}
+
+.qatar-pillar-card.has-photo:hover .pillar-photo-header img {
+  transform: scale(1.07);
+}
+
+.pillar-photo-body {
+  padding: 1.25rem 1rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+/* Episode Map Card with Real Qatar Photo Thumbnail (Slide 09) */
+.episode-map-card.with-thumb {
+  padding: 0.9rem;
+  align-items: center;
+  gap: 1.1rem;
+}
+
+.episode-thumb-box {
+  width: 126px;
+  height: 86px;
+  flex-shrink: 0;
+  border-radius: 11px;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.episode-thumb-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.episode-map-card.with-thumb:hover .episode-thumb-box img {
+  transform: scale(1.08);
+}
+
+.episode-thumb-num {
+  position: absolute;
+  top: 6px;
+  inset-inline-start: 6px;
+  background: rgba(11, 14, 27, 0.85);
+  color: var(--accent-orange);
+  font-weight: 900;
+  font-size: 0.75rem;
+  padding: 0.15rem 0.45rem;
+  border-radius: 6px;
+  backdrop-filter: blur(4px);
+}
+
+/* Qatar Visual Moodboard Strip (Slides 08, 14, 16) */
+.qatar-moodboard-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.9rem;
+  margin-top: 2rem;
+}
+
+.qatar-moodboard-grid.cols-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.qatar-moodboard-item {
+  border-radius: 14px;
+  overflow: hidden;
+  position: relative;
+  aspect-ratio: 16 / 10;
+  cursor: pointer;
+  box-shadow: var(--shadow-subtle);
+  border: 1px solid rgba(47, 58, 141, 0.14);
+}
+
+.qatar-moodboard-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.45s ease;
+}
+
+.qatar-moodboard-item:hover img {
+  transform: scale(1.07);
+}
+
+.qatar-moodboard-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 0.55rem 0.85rem;
+  background: linear-gradient(transparent, rgba(11, 14, 27, 0.88));
+  color: #fff;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+/* Cinematic Card with Photo Header (Slide 10) */
+.cinematic-photo-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--cinematic-border);
+  border-radius: 16px;
+  overflow: hidden;
+  backdrop-filter: blur(8px);
+  transition: var(--transition-fast);
+  display: flex;
+  flex-direction: column;
+}
+
+.cinematic-photo-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--accent-orange);
+}
+
+.cinematic-photo-card .cpc-img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.cinematic-photo-card .cpc-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.45s ease;
+}
+
+.cinematic-photo-card:hover .cpc-img img {
+  transform: scale(1.06);
+}
+
+.cinematic-photo-card .cpc-body {
+  padding: 1.5rem;
+}
+
+/* Social Proof Strip (Slide 12) */
+.social-proof-strip {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.85rem;
+  margin-top: 1.75rem;
+}
+
+.social-proof-thumb {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  aspect-ratio: 4 / 3;
+  cursor: pointer;
+  background: rgba(0, 0, 0, 0.25);
+}
+
+.social-proof-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.social-proof-thumb:hover img {
+  transform: scale(1.06);
+}
+
+@media (max-width: 900px) {
+  .qatar-moodboard-grid,
+  .qatar-moodboard-grid.cols-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .social-proof-strip {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .episode-map-card.with-thumb {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .episode-thumb-box {
+    width: 100%;
+    height: 155px;
+  }
+  .qatar-moodboard-grid,
+  .qatar-moodboard-grid.cols-3 {
+    grid-template-columns: 1fr;
+  }
+  .social-proof-strip {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

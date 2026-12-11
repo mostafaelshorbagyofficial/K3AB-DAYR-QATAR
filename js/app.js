@@ -382,7 +382,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // Episode Bible Expand / Collapse All Toggle
   const expandAllBtn = document.getElementById('expandAllEpisodesBtn');
   if (expandAllBtn) {
-    let allExpanded = false;
+    let allExpanded = true;
     expandAllBtn.addEventListener('click', () => {
       allExpanded = !allExpanded;
       document.querySelectorAll('.episode-acc-card').forEach(card => {

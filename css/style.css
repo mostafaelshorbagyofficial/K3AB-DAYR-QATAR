@@ -3404,15 +3404,16 @@ html[dir="rtl"] .trio-feature-item::before {
     font-size: 2.6rem !important;
   }
 
-  /* 3. Introduction Cover Image: Balanced (+12-15% increase, nicely visible & centered) */
+  /* 3. Introduction Cover Image: Bold, Heroic & Clearly Visible on Mobile */
   #slide-01 .opening-cartoon-hero-img,
   #slide-01 .opening-artwork-hero-img {
-    max-height: 155px !important;
-    max-width: min(48vw, 175px) !important;
+    max-height: 320px !important;
+    max-width: min(78vw, 300px) !important;
     width: auto !important;
     height: auto !important;
     object-fit: contain !important;
-    margin: 0 auto !important;
+    border-radius: 16px !important;
+    margin: 0 auto 1.25rem auto !important;
     display: block !important;
   }
 
@@ -3565,8 +3566,8 @@ html[dir="rtl"] .trio-feature-item::before {
 @media (max-width: 480px) {
   #slide-01 .opening-cartoon-hero-img,
   #slide-01 .opening-artwork-hero-img {
-    max-height: 135px !important;
-    max-width: min(46vw, 145px) !important;
+    max-height: 290px !important;
+    max-width: min(74vw, 270px) !important;
   }
 
   .pricing-amount-val {
@@ -4674,5 +4675,42 @@ body {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+  }
+}
+
+
+/* ==========================================================================
+   QATAR OFFICIAL FLAG SVG ICON STYLING
+   ========================================================================== */
+.qatar-flag-icon {
+  display: inline-block;
+  vertical-align: middle;
+  border-radius: 3px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+  flex-shrink: 0;
+}
+
+.qatar-flag-icon--nav {
+  width: 24px;
+  height: 14px;
+}
+
+.qatar-flag-icon--hero {
+  width: 44px;
+  height: 24px;
+  border-radius: 4px;
+  margin-inline-start: 0.45rem;
+}
+
+.qatar-flag-icon--badge {
+  width: 22px;
+  height: 12px;
+  margin-inline-end: 0.35rem;
+}
+
+@media (max-width: 560px) {
+  .qatar-flag-icon--hero {
+    width: 34px;
+    height: 19px;
   }
 }

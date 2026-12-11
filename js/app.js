@@ -379,6 +379,31 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  // Episode Bible Expand / Collapse All Toggle
+  const expandAllBtn = document.getElementById('expandAllEpisodesBtn');
+  if (expandAllBtn) {
+    let allExpanded = false;
+    expandAllBtn.addEventListener('click', () => {
+      allExpanded = !allExpanded;
+      document.querySelectorAll('.episode-acc-card').forEach(card => {
+        card.open = allExpanded;
+      });
+      expandAllBtn.classList.toggle('is-expanded', allExpanded);
+      const labelAr = expandAllBtn.querySelector('.lang-ar');
+      const labelEn = expandAllBtn.querySelector('.lang-en');
+      if (labelAr) {
+        labelAr.innerHTML = allExpanded
+          ? '<i class="fa-solid fa-compress"></i> طي تفاصيل جميع الحلقات'
+          : '<i class="fa-solid fa-expand"></i> عرض تفاصيل جميع الحلقات الـ 10';
+      }
+      if (labelEn) {
+        labelEn.innerHTML = allExpanded
+          ? '<i class="fa-solid fa-compress"></i> Collapse All 10 Episodes'
+          : '<i class="fa-solid fa-expand"></i> Expand All 10 Episodes';
+      }
+    });
+  }
+
   // Default to Arabic on load
   let initialLang = 'ar';
   try {
